@@ -15,11 +15,11 @@ This section ask for a working Rock, Paper, Scissors game you played as a kid. T
 
 The HTML code that is driving this application is shown below.
 
-> ![RPS Game Code](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Web/Web_Lesson3/Web_Lesson3/images/RPS_Code.png)
+> ![RPS Game Code](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Web/Web_Lesson3/Web_Lesson3/images/RPS-Code.png)
 
 The JavaScript code that is driving this application is shown below. This is still a work in progress.
 
-> ![RPS Game JS](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Web/Web_Lesson3/Web_Lesson3/images/RPS_JS.png)
+> ![RPS Game JS](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Web/Web_Lesson3/Web_Lesson3/images/RPS-JS.png)
 
 # 1. Responsive Web Design (RWD)
 This section ask for a personalized version of a picture that was provided. The design should be responsive to screen size. The web site is shown below.
