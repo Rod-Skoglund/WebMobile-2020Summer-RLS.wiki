@@ -29,7 +29,13 @@ The following screenshots show the inital home screen, the initial search screen
 > ![Populated Search Screen]()
 
 ## Coding Screenshots
-The following shows the key sections of code that make this application work (added by me).
+The following shows the key sections of code that make this application work (added by me). Note: The starter code was not pointing to the data as needed in the EDAMAM (recipe) display. It needed to be changed from "recipe." to "recipe.recipe.".
+
+> ![FourSquare API call]()
+
+> ![EDAMAM API Call]()
+
+> ![Corrections to displayed data]()
 
 ___
 ***************************************************************************************************************
