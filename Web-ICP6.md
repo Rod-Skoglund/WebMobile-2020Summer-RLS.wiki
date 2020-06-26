@@ -14,7 +14,7 @@ If possible, combine both the APIs in a single application.
 (Given starter code has both together. Change the UI if you are going to use this code) 
 
 ## Design:
-I started with the starter code which covers both 1 and 2 above, but is missing key information and code to make it work. I obtained API keys for both FourSquare and EDAMAM websites. These keys are required to request and get info from those websites. With the help from my team mates, I was able to get the call to both the websites and pull the information back so I could display it on the page. 
+I started with the starter code which covers both 1 and 2 above, but is missing key information and code to make it work. I obtained API keys for both FourSquare and EDAMAM websites. These keys are required to request and get info from those websites. With the help from one of my teammates, I was able to get the call to both the websites and pull the information back so I could display it on the page. 
 
 ## UI Changes:
 I changed the background, text color for both the Home and Search routes. I also changed the button so you can read it and to give it more style (bootstrap based changes). I changed the column headers so they are more attractive and give a little more to the look and feel of the page. Because it is using bootstrap, the website is responsive - the two columns will stack when the screen gets too small.
