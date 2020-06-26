@@ -8,7 +8,7 @@ ___
 ### In Class Programming (ICP):
 The Web_Lesson6 sub-folder focuses on learning routers, services, HTTP and RESTful APIs in Angular. It is broken down into two sections; 
 1. Create an application in Angular which displays nearby restaurants (Hint: Use Foursquare API)
-2. Create an application in Angular which displays recipes (Hint: Use EDAMAM API). 
+2. Create an application in Angular which displays recipes (Hint: Use EDAMAM API). <br>
 
 If possible, combine both the APIs in a single application. 
 (Given starter code has both together. Change the UI if you are going to use this code) 
