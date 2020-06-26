@@ -1,4 +1,4 @@
-# **Web-Lesson4**
+# **Web-Lesson6**
 
 ## Web and Mobile Programming (CSEE-5590) course at the University of Missouri - Kansas City (UMKC)
 ### Author: Rod Skoglund
@@ -10,10 +10,10 @@ The Web_Lesson6 sub-folder focuses on learning routers, services, HTTP and RESTf
 2. Create an application in Angular which displays recipes (Hint: Use EDAMAM API). If possible, combine both the APIs in a single application. 
 (Given starter code has both together. Change the UI if you are going to use this code) 
 
-# Design:
+## Design:
 I started with the starter code which covers both 1 and 2 above, but is missing key information and code to make it work. I obtained API keys for both FourSquare and EDAMAM websites. These keys are required to request and get info from those websites. With the help from my team mates, I was able to get the call to both the websites and pull the information back so I could display it on the page. 
 
-# UI Changes:
+## UI Changes:
 I changed the background, text color for both the Home and Search routes. I also changed the button so you can read it and to give it more style (bootstrap based changes). I changed the column headers so they are more attractive and give a little more to the look and feel of the page. Because it is using bootstrap, the website is responsive - the two columns will stack when the screen gets too small.
 
 ### In Class Programming (ICP):
@@ -32,6 +32,7 @@ The following screenshots show the inital home screen, the initial search screen
 ## Coding Screenshots
 The following shows the key sections of code that make this application work (added by me).
 
+___
 ***************************************************************************************************************
 
 > ![Hover Task Initial Page](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Web/Web_Lesson4/Web_Lesson4/images/HoverImage-Initial.png)
