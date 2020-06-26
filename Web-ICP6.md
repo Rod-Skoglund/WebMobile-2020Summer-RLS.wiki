@@ -5,6 +5,7 @@
 
 ___
 
+### In Class Programming (ICP):
 The Web_Lesson6 sub-folder focuses on learning routers, services, HTTP and RESTful APIs in Angular. It is broken down into two sections; 
 1. Create an application in Angular which displays nearby restaurants (Hint: Use Foursquare API)
 2. Create an application in Angular which displays recipes (Hint: Use EDAMAM API). If possible, combine both the APIs in a single application. 
@@ -15,10 +16,6 @@ I started with the starter code which covers both 1 and 2 above, but is missing 
 
 ## UI Changes:
 I changed the background, text color for both the Home and Search routes. I also changed the button so you can read it and to give it more style (bootstrap based changes). I changed the column headers so they are more attractive and give a little more to the look and feel of the page. Because it is using bootstrap, the website is responsive - the two columns will stack when the screen gets too small.
-
-### In Class Programming (ICP):
-# 1. Hover Image task 
-This task is to develop a page (some of which was provided by the startup code) with a larger, blank image and three smaller images on the page. When the user moves the mouse over one of the three smaller images, the image is displayed in the larger blank image with the alt text from the smaller image displayed on the larger page as well. When the mouse is moved off the page, the original screen and all the original images are returned to their areas. The first screen shot below is the initial screen image. The second shows what happens when you move the mouse over one of the three smaller images.
 
 ## Screenshots of the working application.
 The following screenshots show the inital home screen, the initial search screen and the populated search screen. 
@@ -34,6 +31,10 @@ The following shows the key sections of code that make this application work (ad
 
 ___
 ***************************************************************************************************************
+### In Class Programming (ICP):
+# 1. Hover Image task 
+This task is to develop a page (some of which was provided by the startup code) with a larger, blank image and three smaller images on the page. When the user moves the mouse over one of the three smaller images, the image is displayed in the larger blank image with the alt text from the smaller image displayed on the larger page as well. When the mouse is moved off the page, the original screen and all the original images are returned to their areas. The first screen shot below is the initial screen image. The second shows what happens when you move the mouse over one of the three smaller images.
+
 
 > ![Hover Task Initial Page](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Web/Web_Lesson4/Web_Lesson4/images/HoverImage-Initial.png)
 
