@@ -72,6 +72,6 @@ This shows the code for the Edit and Delete buttons
 This following two screenshots show the Book Edit Component code.
 > ![Book Details - button code](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Web/Web_Lesson7/LibraryManagementSystem/images/Code-BookEditComp-1.png)
 
-> ![Book Details - button code](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Web/Web_Lesson7/LibraryManagementSystem/images/Code-BookEditComp-2.png
+> ![Book Details - button code](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Web/Web_Lesson7/LibraryManagementSystem/images/Code-BookEditComp-2.png)
 
 ___
