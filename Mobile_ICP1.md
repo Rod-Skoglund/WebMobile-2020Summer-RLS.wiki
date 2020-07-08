@@ -18,62 +18,21 @@ The application works on my personal phone, but I do not have an emulator workin
 This screen shows the initial login screen with three books that exist in the DB.
 > ![Initial Login Screen](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson1/images/LoginPage.png)
 
-*************************************************************
+*** Welcome Page (Successful login)
+This screen shows the initial login screen with three books that exist in the DB.
+> !Welcome Screen](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson1/images/WelcomePage.png)
 
-### Initial Database
-This shows the initial contents of the database. Not that there are  total of three documents which agrees with the initial page above.
-> ![Initial DB](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Web/Web_Lesson7/LibraryManagementSystem/images/InitialDB.png)
+** Screen shots of the code
+This is the Strings code that provides a link to the link for what is displayed in the page elements.
+This screen shows the initial login screen with three books that exist in the DB.
+> ![Strings Code](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson1/images/StringsCode.png)
 
-### Book Details
-This shows the the details of one of the books
-> ![Book Details](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Web/Web_Lesson7/LibraryManagementSystem/images/BookDetails.png)
+This is the code for the initial Login Page.
+This screen shows the initial login screen with three books that exist in the DB.
+> ![Login Page code](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson1/images/LoginPage.png)
 
-### Creating Book
-This shows the how a book is created
-> ![Book Details](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Web/Web_Lesson7/LibraryManagementSystem/images/CreatingBook.png)
+This is the code for the Welcome Page.
+This screen shows the initial login screen with three books that exist in the DB.
+> ![Login Page code](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson1/images/HomeActivity-Code.png)
 
-### Main with Added Book
-This shows the main page with the added book.
-> ![Main with added book](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Web/Web_Lesson7/LibraryManagementSystem/images/MainPageAddedBook.png)
 
-### Updated Database
-This shows that the new book was added to the databaase. Note there are now 4 documents in teh database
-> ![Updated DB](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Web/Web_Lesson7/LibraryManagementSystem/images/DB-4Docs.png)
-
-### Edit a Book
-This shows how a book can be edited
-> ![Edit a Book](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Web/Web_Lesson7/LibraryManagementSystem/images/EditingBook.png)
-
-### Main with Updated Book
-This shows the main page with the updated book.
-> ![Main with updated book](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Web/Web_Lesson7/LibraryManagementSystem/images/MainChangedBook.png)
-
-### Main with deleted book
-This shows the main page with the updated book.
-> ![Main with deleted book](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Web/Web_Lesson7/LibraryManagementSystem/images/MainAfterDelete.png)
-
-## Code Samples
-
-### Book Schema
-This shows the Book Schema definition.
-> ![Book Schema](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Web/Web_Lesson7/LibraryManagementSystem/images/Code-Schema.png)
-
-### book.js - Update and Delete functions
-This shows the added code for the Update and Delete functionality.
-> ![book.js Update - Delete](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Web/Web_Lesson7/LibraryManagementSystem/images/Code-bookjs-Update-Delete.png)
-
-### Book Details code
-This shows the added code for the buttons on the Book Details page
-> ![Book Details - button code](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Web/Web_Lesson7/LibraryManagementSystem/images/Code-BookDetailComp.png)
-
-### Edit and Details Buttons
-This shows the code for the Edit and Delete buttons
-> ![Book Details - button code](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Web/Web_Lesson7/LibraryManagementSystem/images/Code-UpdateBookButtons.png)
-
-### Book Details code
-This following two screenshots show the Book Edit Component code.
-> ![Book Details - button code](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Web/Web_Lesson7/LibraryManagementSystem/images/Code-BookEditComp-1.png)
-
-> ![Book Details - button code](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Web/Web_Lesson7/LibraryManagementSystem/images/Code-BookEditComp-2.png)
-
-___
