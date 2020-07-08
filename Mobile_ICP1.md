@@ -18,19 +18,19 @@ The application works on my personal phone, but I do not have an emulator workin
 This screen shows the initial login screen with three books that exist in the DB.
 > ![Initial Login Screen](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson1/images/LoginPage.png)
 
-*** Welcome Page (Successful login)
+### Welcome Page (Successful login)
 This screen shows the initial login screen with three books that exist in the DB.
 > ![Welcome Screen](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson1/images/WelcomePage.png)
 
-** Screen shots of the code
+## Screen shots of the code
 This is the Strings code that provides a link to the link for what is displayed in the page elements.
 This screen shows the initial login screen with three books that exist in the DB.
 > ![Strings Code](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson1/images/StringsCode.png)
-<br>
+
 This is the code for the initial Login Page.
 This screen shows the initial login screen with three books that exist in the DB.
 > ![Login Page code](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson1/images/MainActivity-Code.png)
-<br>
+
 This is the code for the Welcome Page.
 This screen shows the initial login screen with three books that exist in the DB.
 > ![Login Page code](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson1/images/HomeActivity-Code.png)
