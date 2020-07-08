@@ -12,13 +12,13 @@ The Mobile_Lesson1 the installation and use of Android Studio to create a simple
 I started with the starter code but it was missing key elements such as several directories and the critical "AndroidManifest.xml" file. After fighting to get it to work, I talked to my teammates and started a new application. The general design was to start on a Login Screen with a title, user name and password entry fields along with a Submit button to process teh login. It will accept only one login (username = admin, Password = admin). Not other login will work. When the user logins in with the admin account, they will be moved to a new page that displays "Welcome" and provides a logout button. The logout button will send you back to the login page.
 
 ## Screenshots of the working application.
-The application works on my personal phone, but I do not have an emulator working yet, so I do not have actual screenshots of it working.. 
+The application works on my personal phone, but I do not have an emulator working yet, so I do not have actual screenshots of it working. The following images show the Initial Login Page as well as the Welcome page which is where you go when you successfully login (with the admin/admin account and password.
+
+### Initial Login Screen
+This screen shows the initial login screen with three books that exist in the DB.
+> ![Initial Login Screen](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson1/images/LoginPage.png)
 
 *************************************************************
-
-### Initial Screen
-This screen shows the initial screen with three books that exist in the DB.
-> ![Initial Home Screen](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Web/Web_Lesson7/LibraryManagementSystem/images/InitialScreen.png)
 
 ### Initial Database
 This shows the initial contents of the database. Not that there are  total of three documents which agrees with the initial page above.
