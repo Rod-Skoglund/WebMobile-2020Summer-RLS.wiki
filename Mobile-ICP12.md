@@ -6,9 +6,10 @@
 ___
 
 ### In Class Programming (ICP):
-The Mobile_Lesson5 focuses on Android Database applications. It woks with two types of database applications: (1) SQLite and (2) Firebase. SQLite is  local DB on the device, Firebase is a cloud based db that is accessible by multiple devices using the same db. This ICP is split into the two DB Applications as shown below.
+The Mobile_Lesson5 focuses on Android Database solutions. It works with two types of database applications: (1) SQLite and (2) Firebase. SQLite is  local DB on the device, Firebase is a cloud based db that is accessible by multiple devices using the same db. This ICP is split into the two DB Applications as shown below.
 
-#SQLite Application
+___
+# SQLite Application
 ## Design:
 I started with the starter code which has a lot of the interaction. I added code in the Employee Activity and XML files to add the Update and Delete functionality for the Employee info.
 
@@ -18,46 +19,116 @@ The following screenshots show the a step by step process of adding this applica
 ### Main Screen
 This screen shows the title screen with the options available for the application. This is provided by the starter code. 
 
-> ![Main Screen](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson4/images/MainPage.png)
+> ![Main Screen](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson5/SQLite/images/mainScreen.png)
 
-### Locate Me Screen
-This screen shows the Locate Me screen. It has successfully found me using the GPS info from my phone.
+### Employer Screen
+This screen shows the main Employer screen.
 
-> ![Locate Me](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson4/images/LocateMe.png)
+> ![Employer Screen](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson5/SQLite/images/EmployerScreen.png/)
 
-### Take Photo Screen
-This screen shows the Take Photo screen. It shows the results of going through the sequence of activating my Camera, taking the picture and putting the picture on this page. 
+### Employer Search Screen
+This screen shows the results of selecting the search button on the Employer screen. It shows the list of employers at the bottom of the screen.
 
-> ![Take Photo](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson4/images/TakePhoto.png)
+> ![Employer Search Screen](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson5/SQLite/images/searchScreen.png)
 
-### Storage Screen
-This screen shows the results of typing in some text, hitting the save button then hitting the open button which shows what was entered, but is reading the info from the phone storage. 
+### Employee Screen
+This screen shows the main Employee screen. It shows teh two additional buttons to perform the Update and Delete functionality.
 
-> ![Storage](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson4/images/Storage.png)
+> ![Employee Screen](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson5/SQLite/images/EmployeeScreen.png)
 
-### Audio Screen
-This screen shows main Audio screen. Unfortunately, I was not able to get this to work. I am assuming I am missing a configuration setting to make this work.  
+### Employee Search
+This screen shows the results of selecting the Search button. It shows the different Employees in the system and their details.  
 
-> ![Audio](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson4/images/Audio1.png)
+> ![Employee Search](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson5/SQLite/images/EmployeeSearch.png)
 
-### Audio Error Screen
-This screen shows the error I receive when I stop the recording an attempt to listen to the recording. 
+### Employee Update
+This screen shows the results of making a change to an employee record. Notice that the position changed from Cook to Pilot and the employer changed from test to Amazon.
 
-> ![Audio Error](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson4/images/AudioError.png)
+> ![Employee Update](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson5/SQLite/images/EmployeeUpdate.png)
+
+### Employee Delete
+This screen shows the results of selecting the Delete button. The search button was selected and you see that the "w1" employee is no longer listed. 
+
+> ![Employee Delete](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson5/SQLite/images/EmployeeDelete.png)
 
 ___
 
-## Code Samples
+## SQLite Code Samples
 
-### AndroidManifest Code
-The following screen shot shows the code entered to allow the application to access the internet and provide an additional location permission for use by the Locate Me activity.
-> ![AndroidManifest.xml](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson4/images/CodeAndroidManifest.png)
+### activity_employee.xml Code
+The following screen shot shows the code activity_employee.xml file. This shows the addition of the Update and Delete buttons.
+> ![activity_employee.xml](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson5/SQLite/images/code-activity_employee-xml.png)
 
-### LocationActivity Code
-This screen show the code from the LocationActivity.jave file which provides the Locate Me functionality to the application.
-> ![LocationActivity.java TODO 4](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson4/images/CodeLocateMe.png)
+### strings.xml Code
+This screen show the code from the strings.xml. This shows the addition of the Update and Delete strings.
+> ![strings.xml](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson5/SQLite/images/code-strings-xml.png)
 
-### StorageActivity Code
-This screen show the code from the StorageActivity.java file provides the Storage functionality to the application.
-> ![LocationActivity.java TODO 4](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson4/images/CodeStorage.png)
+### EmployeeActivity.java - Update Code
+These two screens show the code from the EmployeeActivity.java - Update functionality (too large for a single screen).
+> ![EmployeeActivity.java Update-1](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson5/SQLite/images/code-EmployeeActivity-UpdateDB1.png)
+
+> ![EmployeeActivity.java Update-2](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson5/SQLite/images/code-EmployeeActivity-UpdateDB2.png)
+
+### EmployeeActivity.java Delete Code
+This screen shows the code from the EmployeeActivity.java - Delete functionality.
+> ![EmployeeActivity.java Delete](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson5/SQLite/images/code-EmployeeActivity-Delete.png)
+___
+___
+# Firebase Application
+## Design:
+I started with the starter code which has a lot of the interaction. I added code in the Home Activity and XML files to add the Logout functionality.
+
+## Screenshots of the working Firebase application.
+The following screenshots show the a step by step process of using this application. 
+
+### Initial Firebase Database
+This screen shows the initial Firebase Database. It shows few users already in the system. 
+
+> ![Initial Firebase Database](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson5/Firebase/images/initDB.png)
+
+### Main Screen
+This screen shows the title screen with the options available for the application. This is provided by the starter code. 
+
+> ![Main Screen](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson5/Firebase/images/mainScreen.png)
+
+### Create Account
+This screen shows the screen to create a new account. It shows the entry of a new account.
+
+> ![Employer Screen](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson5/Firebase/images/CreateAccount.png)
+
+### Main SignIn Screen
+After creating the new account, you are sent to the login screen. This shows the empty screen waiting for a user to login.
+
+> ![Employer Search Screen](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson5/Firebase/images/SignIn.png)
+
+### Signing in with the new account
+This shows that we can login with the new account we created above.
+
+> ![Employee Screen](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson5/Firebase/images/SignIn2.png)
+
+### Logged in to the system
+After logging in, it goes to a page where you can add more information about the user.  
+
+> ![Employee Search](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson5/Firebase/images/SignedIn.png)
+
+### Updated Firebase Database
+This shows the Firebase Database after we created the new account. You can see that the new account is included in the Database.
+
+> ![Employee Update](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson5/Firebase/images/UpdatedDB.png)
+
+___
+
+## Firebase Code Samples
+
+### google-services.json Code
+The following screen shot shows the code google-services.json file. This shows teh connection to my Firebase Database.
+> ![google-services.json](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson5/Firebase/images/code-google-services-json.png)
+
+### HomeActivity.java Code
+This screen show the code from the HomeActivity.java Signout functionality.
+> ![HomeActivity.java](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson5/Firebase/images/code-HomeActivity-java.png)
+
+### activity_home.xml Delete Code
+This screen shows the code from the activity_home.xml. It shows the addition of the Signout button.
+> ![activity_home.xml](https://github.com/Rod-Skoglund/WebMobile-2020Summer-RLS/blob/master/2020Summer-Mobile/Mobile_Lesson5/Firebase/images/code-activity_home-xml.png)
 ___
